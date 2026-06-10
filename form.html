@@ -1,0 +1,151 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Course Registration Form</title>
+  </head>
+  <body>
+    <h1 align="center">Course Registration Form</h1>
+
+    <form>
+      <fieldset>
+        <legend>Personal Details</legend>
+
+        <table cellpadding="8">
+          <tr>
+            <td><label for="fname">First Name*</label></td>
+            <td>
+              <input type="text" id="fname" placeholder="Siva NagiReddy" />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="sname">Surname</label></td>
+            <td><input type="text" id="sname" placeholder="Mule" /></td>
+          </tr>
+
+          <tr>
+            <td><label for="mobile">Mobile Number*</label></td>
+            <td>
+              <input type="tel" id="mobile" placeholder="9988776655" required />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="email">Email*</label></td>
+            <td>
+              <input
+                type="email"
+                id="email"
+                placeholder="siva@gmail.com"
+                required
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="password">Password*</label></td>
+            <td>
+              <input type="password" id="password" required />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="cpassword">Confirm Password*</label></td>
+            <td>
+              <input type="password" id="cpassword" required />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="dob">Date of Birth*</label></td>
+            <td>
+              <input type="date" id="dob" placeholder="2000-01-01" required />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label>Gender*</label></td>
+            <td>
+              <input type="radio" name="gender" value="Male" /> Male
+              <input type="radio" name="gender" value="Female" /> Female
+              <input type="radio" name="gender" value="Others" /> Others
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="country">Select Country*</label></td>
+            <td>
+              <select id="country" required>
+                <option value="">-- Select --</option>
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="Canada">Canada</option>
+                <option value="Australia">Australia</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="photo">Upload Picture</label></td>
+            <td><input type="file" id="photo" /></td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <br />
+
+      <fieldset>
+        <legend>Course Details</legend>
+
+        <table cellpadding="8">
+          <tr>
+            <td><label for="course">Select Course*</label></td>
+            <td>
+              <select id="course" required>
+                <option value="">-- Select --</option>
+                <option value="Java Full Stack">Java Full Stack</option>
+                <option value="Python Full Stack">Python Full Stack</option>
+                <option value="Data Science">Data Science</option>
+                <option value="MERN Stack">MERN Stack</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label>Delivery Mode*</label></td>
+            <td>
+              <input type="radio" name="mode" value="Online" /> Online
+              <input type="radio" name="mode" value="Offline" /> Offline
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="institute">Institute Name</label></td>
+            <td>
+              <input type="text" id="institute" value="TAP ACADEMY" readonly />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="comments">Comments</label></td>
+            <td>
+              <textarea
+                id="comments"
+                rows="5"
+                cols="40"
+                placeholder="Any additional comments or questions..."
+              ></textarea>
+            </td>
+          </tr>
+
+          <tr>
+            <td colspan="2" align="center">
+              <button type="reset">Clear Form</button>
+              <button type="submit">Submit Registration</button>
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+    </form>
+  </body>
+</html>
